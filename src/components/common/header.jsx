@@ -36,7 +36,7 @@ function Header({ logoText = 'block.dev' }) {
       position="sticky"
       elevation={ 0 }
       sx={ {
-        bgcolor: 'rgba(246, 243, 238, 0.85)',
+        bgcolor: 'rgba(251, 245, 239, 0.85)',
         backdropFilter: 'blur(12px)',
         borderBottom: 1,
         borderColor: 'divider',

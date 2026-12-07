@@ -29,7 +29,7 @@ function CodeBlock({ code, title = 'JSX' }) {
   };
 
   return (
-    <Box sx={ { bgcolor: '#3A3531', color: '#F6F3EE', borderRadius: 3, overflow: 'hidden' } }>
+    <Box sx={ { bgcolor: 'pastel.coconut', color: '#FBF5EF', borderRadius: 3, overflow: 'hidden' } }>
       <Box
         sx={ {
           display: 'flex',

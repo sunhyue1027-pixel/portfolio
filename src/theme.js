@@ -1,7 +1,14 @@
 import { createTheme } from '@mui/material/styles';
 
 /**
- * 컬러칩으로 바꿀 수 있는 포인트 컬러 목록 (파스텔 톤)
+ * 컬러 조합 기준
+ * - 메인: Sky Blue #A5D8F3
+ * - 레퍼런스 팔레트 (studio treize "Soft Pastel Summer"):
+ *   Soft Daisy #F4E1A7 · Coconut Shell #3B2414 · Dusty Coral #DAA095 · Pink Sand #E7CCC5
+ */
+
+/**
+ * 컬러칩으로 바꿀 수 있는 포인트 컬러 목록
  * - key: 저장·식별용 이름
  * - main: 포인트 컬러 (블록, 버튼 배경)
  * - light: 아주 옅은 배경용 색
@@ -9,32 +16,32 @@ import { createTheme } from '@mui/material/styles';
  * - label: 화면 표시용 이름
  */
 export const ACCENT_COLORS = [
-  { key: 'sky', main: '#A9CFEF', light: '#E3F0FA', dark: '#2F6A9A', label: 'Light Blue' },
-  { key: 'pink', main: '#F4BFCF', light: '#FCEAF0', dark: '#A8436A', label: 'Pastel Pink' },
-  { key: 'butter', main: '#F6DE8D', light: '#FDF5DA', dark: '#7D5E00', label: 'Pastel Yellow' },
-  { key: 'lavender', main: '#CBC3F0', light: '#EFECFB', dark: '#5E4FB0', label: 'Lavender' },
+  { key: 'sky', main: '#A5D8F3', light: '#E6F4FC', dark: '#2B6788', label: 'Sky Blue' },
+  { key: 'daisy', main: '#F4E1A7', light: '#FCF5DE', dark: '#7A5A12', label: 'Soft Daisy' },
+  { key: 'coral', main: '#DAA095', light: '#F7E8E4', dark: '#A2483A', label: 'Dusty Coral' },
+  { key: 'sand', main: '#E7CCC5', light: '#F8EEEB', dark: '#9A5A4E', label: 'Pink Sand' },
 ];
 
 export const DEFAULT_ACCENT_KEY = 'sky';
 
-/** 사이트 공통 기본 색상 (웜그레이 베이스, 포인트 컬러와 무관하게 고정) */
+/** 사이트 공통 기본 색상 (크림 베이스 + Coconut Shell 글자) */
 const BASE_COLORS = {
-  background: '#F6F3EE',
-  paper: '#FFFDFA',
-  textPrimary: '#3A3531',
-  textSecondary: '#6F675E',
-  divider: '#E6E0D7',
+  background: '#FBF5EF',
+  paper: '#FFFCF8',
+  textPrimary: '#3B2414',
+  textSecondary: '#7A5E50',
+  divider: '#EEDFD8',
 };
 
-/** 포인트 컬러와 함께 쓰는 파스텔 보조 색상 (sx에서 'pastel.pink'처럼 사용) */
+/** 포인트 컬러와 함께 쓰는 보조 색상 (sx에서 'pastel.coral'처럼 사용) */
 const PASTEL_COLORS = {
-  sky: '#A9CFEF',
-  pink: '#F4BFCF',
-  pinkLight: '#FCEAF0',
-  yellow: '#F6DE8D',
-  yellowLight: '#FDF5DA',
-  warmGray: '#E3DCD2',
-  warmGrayLight: '#EEE9E2',
+  sky: '#A5D8F3',
+  yellow: '#F4E1A7',
+  yellowLight: '#FCF5DE',
+  coral: '#DAA095',
+  sand: '#E7CCC5',
+  sandLight: '#F8EEEB',
+  coconut: '#3B2414',
 };
 
 const FONT_SANS = '"SUIT Variable", "SUIT", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
@@ -52,9 +59,9 @@ export function createAppTheme(accentKey = DEFAULT_ACCENT_KEY) {
   return createTheme({
     palette: {
       mode: 'light',
-      /** 파스텔 배경 위에는 흰 글자 대신 진한 웜그레이 글자를 쓴다. */
+      /** 파스텔 배경 위에는 흰 글자 대신 Coconut Shell 글자를 쓴다. */
       primary: { main: accent.main, light: accent.light, dark: accent.dark, contrastText: BASE_COLORS.textPrimary },
-      secondary: { main: PASTEL_COLORS.pink, light: PASTEL_COLORS.pinkLight, contrastText: BASE_COLORS.textPrimary },
+      secondary: { main: PASTEL_COLORS.coral, light: PASTEL_COLORS.sand, contrastText: BASE_COLORS.textPrimary },
       pastel: PASTEL_COLORS,
       background: { default: BASE_COLORS.background, paper: BASE_COLORS.paper },
       text: { primary: BASE_COLORS.textPrimary, secondary: BASE_COLORS.textSecondary },

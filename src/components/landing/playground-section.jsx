@@ -146,7 +146,7 @@ function PlaygroundSection() {
                 alignItems: 'center',
                 justifyContent: 'center',
                 p: 4,
-                backgroundImage: 'radial-gradient(rgba(58, 53, 49, 0.1) 1px, transparent 1px)',
+                backgroundImage: 'radial-gradient(rgba(59, 36, 20, 0.1) 1px, transparent 1px)',
                 backgroundSize: '16px 16px',
               } }
             >
