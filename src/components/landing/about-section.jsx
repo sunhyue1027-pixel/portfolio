@@ -101,7 +101,7 @@ function AboutSection() {
                     <Box component="span" sx={ { bgcolor: 'secondary.light', borderRadius: 999, px: 1.5, py: 0.5 } }>
                       { item.from }
                     </Box>
-                    <Box component="span" aria-hidden="true" sx={ { color: 'primary.main', fontWeight: 700 } }>→</Box>
+                    <Box component="span" aria-hidden="true" sx={ { color: 'primary.dark', fontWeight: 700 } }>→</Box>
                     <Box component="span" sx={ { fontWeight: 600 } }>{ item.to }</Box>
                   </Box>
                 )) }
@@ -112,12 +112,12 @@ function AboutSection() {
 
         <Grid size={ { xs: 12, md: 6 } }>
           <Reveal delay={ 100 } sx={ { height: '100%' } }>
-            <Box sx={ { ...CARD_STYLE, bgcolor: 'text.primary', color: 'background.paper', borderColor: 'text.primary' } }>
-              <Box sx={ { ...CARD_LABEL_STYLE, color: 'secondary.main' } }>WHAT&apos;S NEXT</Box>
+            <Box sx={ { ...CARD_STYLE, bgcolor: 'pastel.yellowLight', borderColor: 'pastel.yellow' } }>
+              <Box sx={ CARD_LABEL_STYLE }>WHAT&apos;S NEXT</Box>
               <Typography variant="h4" sx={ { fontSize: { xs: '1.5rem', md: '1.8rem' }, lineHeight: 1.35 } }>
                 디자인 시스템을 직접 설계하고 운영하는 프론트엔드 개발자
               </Typography>
-              <Typography variant="body1" sx={ { mt: 2, opacity: 0.75 } }>
+              <Typography variant="body1" color="text.secondary" sx={ { mt: 2 } }>
                 컴포넌트 하나에서 시작해, 팀 전체가 함께 쓰는 블록 상자를 만드는 것이 목표입니다.
               </Typography>
             </Box>

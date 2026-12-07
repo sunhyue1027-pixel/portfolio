@@ -47,7 +47,15 @@ function HeroSection() {
             >
               I build interfaces,
               <br />
-              <Box component="span" sx={ { color: 'primary.main', transition: 'color 0.4s ease' } }>
+              { /* 파스텔 글자는 잘 안 보여서, 글자는 진하게 두고 형광펜처럼 파스텔 밑줄을 깐다. */ }
+              <Box
+                component="span"
+                sx={ (theme) => ({
+                  backgroundImage: `linear-gradient(transparent 58%, ${theme.palette.primary.main} 58%, ${theme.palette.primary.main} 92%, transparent 92%)`,
+                  px: 0.5,
+                  mx: -0.5,
+                }) }
+              >
                 block by block.
               </Box>
             </Typography>

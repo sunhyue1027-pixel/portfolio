@@ -118,12 +118,14 @@ function SkillCard({ name, level, evidence, isBonus = false }) {
         <Box
           sx={ {
             ...FACE_STYLE,
-            bgcolor: 'text.primary',
-            color: 'background.paper',
+            bgcolor: 'primary.light',
+            color: 'text.primary',
+            border: 1,
+            borderColor: 'primary.main',
             transform: 'rotateY(180deg)',
           } }
         >
-          <Box sx={ { fontFamily: 'overline.fontFamily', fontSize: '0.75rem', color: 'secondary.main', mb: 1.5 } }>
+          <Box sx={ { fontFamily: 'overline.fontFamily', fontSize: '0.75rem', color: 'primary.dark', mb: 1.5 } }>
             Lv.{ level } · { levelInfo?.description }
           </Box>
           <Box component="ul" sx={ { m: 0, pl: 2.5, display: 'flex', flexDirection: 'column', gap: 1 } }>

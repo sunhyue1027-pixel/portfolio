@@ -8,7 +8,7 @@ const dropIn = keyframes`
 
 /**
  * 블록 목록
- * - tone: primary(포인트 컬러), secondary(코랄), ink(검정), paper(흰색)
+ * - tone: primary(포인트 컬러), secondary(파스텔 핑크), yellow(파스텔 노랑), gray(웜그레이), paper(흰색)
  * - label: 블록 위 코드 라벨
  * - span: 가로로 차지하는 칸 수
  */
@@ -16,8 +16,8 @@ const BLOCKS = [
   { tone: 'primary', label: '<Hero />', span: 2 },
   { tone: 'secondary', label: '', span: 1 },
   { tone: 'paper', label: '<Nav />', span: 1 },
-  { tone: 'ink', label: '<Card />', span: 1 },
-  { tone: 'paper', label: '', span: 1 },
+  { tone: 'yellow', label: '<Card />', span: 1 },
+  { tone: 'gray', label: '', span: 1 },
   { tone: 'primary', label: '', span: 1 },
   { tone: 'secondary', label: '<Modal />', span: 1 },
   { tone: 'paper', label: '<Button />', span: 2 },
@@ -27,7 +27,8 @@ const BLOCKS = [
 const TONE_STYLES = {
   primary: { bgcolor: 'primary.main', color: 'primary.contrastText' },
   secondary: { bgcolor: 'secondary.main', color: 'text.primary' },
-  ink: { bgcolor: 'text.primary', color: 'background.paper' },
+  yellow: { bgcolor: 'pastel.yellow', color: 'text.primary' },
+  gray: { bgcolor: 'pastel.warmGray', color: 'text.primary' },
   paper: { bgcolor: 'background.paper', color: 'text.primary', border: 1, borderColor: 'divider' },
 };
 

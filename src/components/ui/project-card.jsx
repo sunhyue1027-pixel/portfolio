@@ -43,7 +43,7 @@ function ProjectCard({ index, project }) {
     >
       { /* 왼쪽: 소개 */ }
       <Box sx={ { display: 'flex', flexDirection: 'column', gap: 2 } }>
-        <Box sx={ { fontFamily: 'h1.fontFamily', fontSize: '3rem', fontWeight: 700, lineHeight: 1, color: 'primary.main' } }>
+        <Box sx={ { fontFamily: 'h1.fontFamily', fontSize: '3rem', fontWeight: 700, lineHeight: 1, color: 'primary.dark' } }>
           { String(index + 1).padStart(2, '0') }
         </Box>
         <Typography variant="h3" sx={ { fontSize: { xs: '1.5rem', md: '1.85rem' } } }>
@@ -87,7 +87,7 @@ function ProjectCard({ index, project }) {
             )) }
           </Box>
         </Box>
-        <Box sx={ { bgcolor: 'background.default', borderRadius: 3, p: 2.5, borderLeft: 4, borderColor: 'primary.main' } }>
+        <Box sx={ { bgcolor: 'primary.light', borderRadius: 3, p: 2.5, borderLeft: 4, borderColor: 'primary.main' } }>
           <Box sx={ STEP_LABEL_STYLE }>RESULT</Box>
           <Typography variant="body1" sx={ { fontWeight: 600 } }>{ result }</Typography>
         </Box>

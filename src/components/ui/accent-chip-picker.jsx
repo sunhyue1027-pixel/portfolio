@@ -44,7 +44,7 @@ function AccentChipPicker() {
                 border: '3px solid',
                 borderColor: isSelected ? 'background.paper' : 'transparent',
                 bgcolor: color.main,
-                boxShadow: isSelected ? `0 0 0 2px ${color.main}` : 'none',
+                boxShadow: isSelected ? `0 0 0 2px ${color.dark}` : 'none',
                 cursor: 'pointer',
                 transition: 'transform 0.2s ease',
                 '&:hover': { transform: 'scale(1.12)' },
