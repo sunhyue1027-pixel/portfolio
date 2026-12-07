@@ -7,29 +7,28 @@ const dropIn = keyframes`
 `;
 
 /**
- * 블록 목록
- * - tone: primary(포인트 컬러), secondary(Dusty Coral), yellow(Soft Daisy), sand(Pink Sand), paper(흰색)
+ * 블록 목록 (하늘색 배너 위에 놓이므로 하늘색 블록은 쓰지 않는다)
+ * - tone: coconut(브라운), yellow(파스텔 옐로), pink(파스텔 핑크), paper(흰색)
  * - label: 블록 위 코드 라벨
  * - span: 가로로 차지하는 칸 수
  */
 const BLOCKS = [
-  { tone: 'primary', label: '<Hero />', span: 2 },
-  { tone: 'secondary', label: '', span: 1 },
+  { tone: 'coconut', label: '<Hero />', span: 2 },
+  { tone: 'pink', label: '', span: 1 },
   { tone: 'paper', label: '<Nav />', span: 1 },
   { tone: 'yellow', label: '<Card />', span: 1 },
-  { tone: 'sand', label: '', span: 1 },
-  { tone: 'primary', label: '', span: 1 },
-  { tone: 'secondary', label: '<Modal />', span: 1 },
+  { tone: 'paper', label: '', span: 1 },
+  { tone: 'coconut', label: '', span: 1 },
+  { tone: 'pink', label: '<Modal />', span: 1 },
   { tone: 'paper', label: '<Button />', span: 2 },
-  { tone: 'primary', label: '<Grid />', span: 2 },
+  { tone: 'yellow', label: '<Grid />', span: 2 },
 ];
 
 const TONE_STYLES = {
-  primary: { bgcolor: 'primary.main', color: 'primary.contrastText' },
-  secondary: { bgcolor: 'secondary.main', color: 'text.primary' },
+  coconut: { bgcolor: 'pastel.coconut', color: 'pastel.cream' },
   yellow: { bgcolor: 'pastel.yellow', color: 'text.primary' },
-  sand: { bgcolor: 'pastel.sand', color: 'text.primary' },
-  paper: { bgcolor: 'background.paper', color: 'text.primary', border: 1, borderColor: 'divider' },
+  pink: { bgcolor: 'pastel.pink', color: 'text.primary' },
+  paper: { bgcolor: 'background.paper', color: 'text.primary' },
 };
 
 /**
@@ -48,7 +47,7 @@ function HeroBlocks() {
         gridTemplateColumns: 'repeat(4, 1fr)',
         gap: { xs: 1, md: 1.5 },
         width: '100%',
-        maxWidth: 440,
+        maxWidth: 420,
         mx: 'auto',
       } }
     >
@@ -58,14 +57,13 @@ function HeroBlocks() {
           sx={ {
             ...TONE_STYLES[block.tone],
             gridColumn: `span ${block.span}`,
-            height: { xs: 64, md: 88 },
+            height: { xs: 56, md: 84 },
             borderRadius: 3,
             display: 'flex',
             alignItems: 'flex-end',
             p: 1.5,
             fontFamily: 'overline.fontFamily',
             fontSize: { xs: '0.7rem', md: '0.8rem' },
-            transition: 'background-color 0.4s ease',
             animation: `${dropIn} 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both`,
             animationDelay: `${index * 90}ms`,
             '@media (prefers-reduced-motion: reduce)': { animation: 'none' },

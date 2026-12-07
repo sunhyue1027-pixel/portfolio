@@ -8,10 +8,8 @@ import Switch from '@mui/material/Switch';
 import TextField from '@mui/material/TextField';
 import ToggleButton from '@mui/material/ToggleButton';
 import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
-import Typography from '@mui/material/Typography';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
 
-import AccentChipPicker from '../ui/accent-chip-picker.jsx';
 import CodeBlock from '../ui/code-block.jsx';
 import SectionContainer from '../ui/section-container.jsx';
 import buildButtonCode from '../../utils/build-button-code.js';
@@ -46,11 +44,11 @@ function PlaygroundSection() {
   const code = buildButtonCode({ variant, size, radius: displayRadius, hasIcon, label });
 
   return (
-    <SectionContainer id="playground" eyebrow="04 / Playground" title="Component Playground">
-      <Typography variant="body1" color="text.secondary" sx={ { mb: { xs: 4, md: 5 }, maxWidth: 640 } }>
-        직접 조립해 보세요. 옵션을 바꾸면 미리보기와 React 코드가 함께 바뀝니다.
-      </Typography>
-
+    <SectionContainer
+      id="playground"
+      title="Make Your Own"
+      subtitle="직접 조립해 보세요. 옵션을 바꾸면 미리보기와 React 코드가 함께 바뀝니다."
+    >
       <Grid container spacing={ { xs: 3, md: 4 } }>
         { /* 조립 패널 */ }
         <Grid size={ { xs: 12, md: 5 } }>
@@ -123,11 +121,6 @@ function PlaygroundSection() {
               control={ <Switch checked={ hasIcon } onChange={ (event) => setHasIcon(event.target.checked) } /> }
               label="아이콘 표시"
             />
-
-            <Box>
-              <Box sx={ CONTROL_LABEL_STYLE }>COLOR</Box>
-              <AccentChipPicker />
-            </Box>
           </Box>
         </Grid>
 
@@ -142,6 +135,7 @@ function PlaygroundSection() {
                 border: 2,
                 borderStyle: 'dashed',
                 borderColor: 'divider',
+                bgcolor: 'background.paper',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',

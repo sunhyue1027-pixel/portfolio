@@ -1,14 +1,17 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import CssBaseline from '@mui/material/CssBaseline';
+import { ThemeProvider } from '@mui/material/styles';
 
 import App from './App.jsx';
-import AccentThemeProvider from './components/common/accent-theme-provider.jsx';
+import theme from './theme.js';
 import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <AccentThemeProvider>
+    <ThemeProvider theme={ theme }>
+      <CssBaseline />
       <App />
-    </AccentThemeProvider>
+    </ThemeProvider>
   </React.StrictMode>,
 );
