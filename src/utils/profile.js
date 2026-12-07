@@ -4,10 +4,10 @@
  * TODO: name, email, resumeUrl을 채우면 Hero·Contact·Footer에 바로 반영된다.
  */
 const PROFILE = {
-  name: '',
+  name: '서은',
   role: '신입 프론트엔드 개발자',
   logoText: 'block.dev',
-  email: '',
+  email: 'sunhyue1027@gmail.com',
   resumeUrl: '',
   githubUrl: 'https://github.com/sunhyue1027-pixel',
 };
